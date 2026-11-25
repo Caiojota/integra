@@ -1,0 +1,58 @@
+/*
+  Integra+ — design tokens
+  Gerado a partir do Design System "Integra+" (logo, cor, tipografia).
+  Troque aqui se o brand book mudar — todo o app lê essas variáveis.
+*/
+:root {
+  /* cor — tema claro (padrão) */
+  --brand: #0F1A42;
+  --accent: #F4B728;
+  --ink: #10162F;
+  --muted: #5B6178;
+  --surface-100: #FFFFFF;
+  --surface-200: #F3F5FA;
+  --border: #E3E6F0;
+  --success: #1E9E6B;
+  --warning: #C9850F;
+  --danger: #D1403A;
+
+  /* tipografia */
+  --font-display: 'Poppins', 'Segoe UI', sans-serif;
+  --font-sans: 'Inter', 'Segoe UI', sans-serif;
+
+  /* espaçamento */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* raio */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+}
+
+[data-theme="dark"] {
+  --brand: #3C52A8;
+  --accent: #F4B728;
+  --ink: #F3F4F8;
+  --muted: #A6ACC4;
+  --surface-100: #0B0F23;
+  --surface-200: #141935;
+  --border: #262C4D;
+  --success: #34C98B;
+  --warning: #F0A93A;
+  --danger: #F06D66;
+}
+
+body {
+  background: var(--surface-100);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  margin: 0;
+}
